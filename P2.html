@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d35">
+  <title>موعدك | احجز خدمتك بسهولة</title>
+  <style>
+    :root{--green:#173e35;--green2:#245b4b;--mint:#e7efe9;--cream:#f5f2ea;--gold:#d7a94f;--ink:#17231f;--muted:#75817b;--line:#e1e7e2;--white:#fff;--shadow:0 18px 50px #173e3517}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbfcfa;color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+    button,input,select{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{height:76px;background:#ffffffed;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+    .head{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:800}.brand-icon{height:42px;width:42px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-size:23px}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500}.nav{display:flex;align-items:center;gap:25px;font-size:14px}.nav a:hover{color:var(--green2)}.nav button{background:transparent;border:0;color:var(--ink)}
+    .btn{border:0;border-radius:10px;padding:12px 17px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.18s}.btn:hover{transform:translateY(-1px)}.primary{background:var(--green);color:#fff}.outline{background:#fff;border:1px solid var(--line);color:var(--green)}.light{background:#fff;color:var(--green)}
+    .demo-strip{background:#fff8e7;border-bottom:1px solid #f1e4c4;color:#795d21;font-size:12px;padding:9px 0}.demo-inner{display:flex;justify-content:space-between;align-items:center;gap:10px}.demo-strip b{margin-left:5px}
+    .hero{margin:23px auto 0;background:linear-gradient(120deg,#153b33,#28604f);border-radius:24px;color:#fff;min-height:404px;display:grid;grid-template-columns:1.04fr .96fr;overflow:hidden}.hero-copy{padding:57px 64px}.eyebrow{font-size:12px;font-weight:800;color:#91b5a5}.hero h1{font-size:49px;line-height:1.16;margin:14px 0}.hero h1 em{font-style:normal;color:#d9e8df}.hero-copy p{color:#d2dfd8;line-height:1.9;max-width:510px}.hero-actions{display:flex;align-items:center;gap:16px;margin-top:22px}.hero-actions .btn{padding:13px 20px}.trust{display:flex;gap:18px;margin-top:26px;color:#d0dfd7;font-size:12px}.hero-art{position:relative;display:grid;place-items:center}.appointment-card{width:300px;background:#fff;color:var(--ink);border-radius:18px;padding:20px;box-shadow:0 25px 70px #071c17aa;transform:rotate(-2deg)}.card-head{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.today{font-size:42px;font-weight:800;color:var(--green);margin:18px 0}.today small{font-size:14px;color:var(--muted);font-weight:500}.line{height:1px;background:var(--line);margin:15px 0}.appt-service{display:flex;align-items:center;gap:11px}.service-icon{width:40px;height:40px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-size:19px}.appt-service small{display:block;color:var(--muted);margin-top:4px}.ok{margin-right:auto;color:#298250;background:#e8f5eb;border-radius:50%;width:26px;height:26px;display:grid;place-items:center}.toast-float{position:absolute;bottom:64px;right:5%;background:#fff;color:var(--ink);border-radius:12px;padding:13px 16px;box-shadow:var(--shadow);font-size:13px}.toast-float span{color:var(--muted);display:block;margin-top:4px;font-size:11px}
+    section.content{padding:48px 0}.section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px}.section-title h2{margin:6px 0 0;font-size:28px}.section-title .sub{font-size:13px;color:var(--muted)}.eyebrow-dark{color:#668777}
+    .categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.category{border:1px solid var(--line);border-radius:14px;background:#fff;padding:17px 14px;min-height:125px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.category:hover,.category.active{border-color:#85a796;box-shadow:var(--shadow);transform:translateY(-2px)}.category.active{background:#f0f6f1}.cat-icon{width:39px;height:39px;border-radius:12px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-size:19px}.category b{font-size:13px}.category small{font-size:11px;color:var(--muted)}
+    .providers-section{background:var(--cream);padding:48px 0}.search{display:grid;grid-template-columns:1fr 210px 100px;gap:9px;padding:9px;background:#fff;border-radius:13px;margin:20px 0}.search input,.search select{border:1px solid var(--line);border-radius:8px;padding:11px 12px;min-width:0;background:white;outline-color:#89a899}.providers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.provider{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:.2s}.provider:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.cover{height:104px;background:linear-gradient(130deg,#d9e8df,#f0eadc);position:relative}.avatar{position:absolute;right:19px;bottom:-29px;width:60px;height:60px;border-radius:50%;background:var(--green);color:white;border:4px solid white;display:grid;place-items:center;font-size:24px;font-weight:800}.tag{position:absolute;left:12px;top:12px;background:white;border-radius:20px;padding:6px 10px;font-size:11px;color:var(--green)}.provider-body{padding:38px 17px 17px}.provider-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.provider h3{margin:0;font-size:17px}.rating{background:#fff7df;color:#8b6a20;padding:5px 8px;border-radius:20px;white-space:nowrap;font-size:12px}.provider p{color:var(--muted);font-size:12px;line-height:1.7;min-height:40px}.location{font-size:12px;color:var(--muted);margin:13px 0}.provider .btn{width:100%;font-size:13px}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:21px}.step span{font-size:13px;color:var(--gold);font-weight:800}.step h3{margin:9px 0}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.cta{margin:10px auto 50px;padding:30px 36px;background:var(--green);color:#fff;border-radius:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:7px 0}.cta p{color:#ccdbd3;margin:0;font-size:13px}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px}
+    .empty{grid-column:1/-1;padding:35px;background:#fff;border-radius:14px;text-align:center;color:var(--muted)}.empty h3{color:var(--ink)}
+    .modal-backdrop{position:fixed;inset:0;background:#101b17a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal-backdrop.show{display:flex}.modal{width:min(600px,100%);max-height:90vh;overflow:auto;background:white;border-radius:18px;padding:24px;box-shadow:0 30px 100px #0005}.modal-head{display:flex;align-items:start;justify-content:space-between;gap:15px}.modal-head h2{margin:0 0 5px}.modal-head p{margin:0;color:var(--muted);font-size:13px}.close{border:0;background:#f2f4f2;border-radius:9px;width:36px;height:36px;font-size:21px}.field{display:block;margin:17px 0;font-size:13px;font-weight:700}.field select,.field input,.field textarea{display:block;margin-top:7px;width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:white}.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 18px}.slot{border:1px solid var(--line);background:white;border-radius:8px;padding:10px;color:var(--green)}.slot:hover,.slot.selected{background:var(--green);color:white}.slot:disabled{opacity:.35;cursor:not-allowed;background:#f1f2f1;color:#89918d}.modal-actions{display:flex;gap:9px;margin-top:18px}.modal-actions .btn{flex:1}.alert{padding:10px 12px;border-radius:9px;background:#e9f6ec;color:#24703c;margin:12px 0;font-size:13px}.booking-list{display:grid;gap:10px;margin-top:14px}.booking-item{border:1px solid var(--line);border-radius:11px;padding:13px;display:flex;justify-content:space-between;align-items:center;gap:10px}.booking-item small{display:block;color:var(--muted);margin-top:5px}.pill{font-size:11px;border-radius:20px;background:#fff2d6;color:#805e14;padding:5px 9px}.cancel{background:none;border:0;color:#a33;font-size:12px;margin-top:7px;padding:0}
+    @media(max-width:850px){.hero{grid-template-columns:1fr}.hero-copy{padding:42px 28px}.hero h1{font-size:39px}.hero-art{display:none}.categories{grid-template-columns:repeat(3,1fr)}.providers{grid-template-columns:repeat(2,1fr)}.nav>a:not(.primary){display:none}.trust{flex-wrap:wrap}.search{grid-template-columns:1fr 150px}.search .btn{grid-column:1/-1}.section-title .sub{display:none}}
+    @media(max-width:560px){.wrap{width:calc(100% - 26px)}.head{height:68px}.nav{gap:9px}.nav .primary{padding:10px;font-size:12px}.brand{font-size:20px}.hero{margin-top:13px}.hero-copy{padding:35px 22px}.hero h1{font-size:34px}.categories{grid-template-columns:repeat(2,1fr)}.providers{grid-template-columns:1fr}.section-title h2{font-size:24px}.how{grid-template-columns:1fr}.cta{display:block;padding:24px}.cta .btn{margin-top:16px}.foot{align-items:flex-start;flex-direction:column}.search{grid-template-columns:1fr}.search .btn{grid-column:auto}.slots{grid-template-columns:repeat(3,1fr)}.modal{padding:18px}.booking-item{align-items:flex-start;flex-direction:column}}
+    @media print{header,.demo-strip,.hero,.categories,.search,.how,.cta,footer,.modal-backdrop{display:none!important}.providers-section{background:white}.provider{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <div class="demo-strip"><div class="wrap demo-inner"><span><b>وضع العرض المحلي</b> الحجوزات التجريبية تُحفظ في هذا المتصفح فقط، وليست متصلة بقاعدة البيانات.</span><button id="clearDemo" style="border:0;background:none;color:inherit;text-decoration:underline">مسح حجوزاتي التجريبية</button></div></div>
+  <header><div class="wrap head">
+    <a class="brand" href="#"><span class="brand-icon">م</span><span>موعدك<small>خدماتك في وقتك</small></span></a>
+    <nav class="nav"><a href="#categories">التصنيفات</a><a href="#providers">مقدمو الخدمات</a><a href="#how">كيف يعمل؟</a><button class="btn outline" id="myBookings">حجوزاتي <span id="bookingCount">0</span></button><a class="btn primary" href="#providers">احجز الآن</a></nav>
+  </div></header>
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy"><span class="eyebrow">حجز أذكى، انتظار أقل</span><h1>موعدك القادم<br><em>على بُعد خطوات.</em></h1><p>اكتشف مقدمي الخدمات في منطقتك، اختر الخدمة والوقت المناسب، وتابع حجزك من مكان واحد.</p><div class="hero-actions"><a class="btn light" href="#providers">اكتشف الخدمات <span>←</span></a><span style="font-size:12px;color:#d5e0da">حجوزات سهلة وآمنة</span></div><div class="trust"><span>✓ مواعيد واضحة</span><span>✓ متابعة سهلة</span><span>✓ بدون رسوم حجز</span></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="appointment-card"><div class="card-head"><span>موعد جديد</span><span style="color:var(--gold)">●</span></div><div class="today">٢٤ <small>ديسمبر</small></div><div class="line"></div><div class="appt-service"><span class="service-icon">✦</span><span><b>استشارة طبية</b><small>اليوم · ١٠:٣٠ صباحًا</small></span><span class="ok">✓</span></div></div><div class="toast-float">✓ تم تأكيد الموعد<span>نتمنى لك تجربة سعيدة</span></div></div>
+    </section>
+    <section class="wrap content" id="categories"><div class="section-title"><div><span class="eyebrow eyebrow-dark">ابدأ من هنا</span><h2>ابحث حسب نوع الخدمة</h2></div><span class="sub">اختر التصنيف المناسب لاحتياجك</span></div><div class="categories" id="categoriesList"></div></section>
+    <section class="providers-section" id="providers"><div class="wrap"><div class="section-title"><div><span class="eyebrow eyebrow-dark">أماكن موثوقة</span><h2>مقدمو الخدمات</h2></div><span class="sub" id="providerCount"></span></div><div class="search"><input id="searchBox" placeholder="ابحث عن خدمة أو مقدم خدمة أو منطقة"><select id="categoryFilter"><option value="">كل التصنيفات</option></select><button class="btn primary" id="searchButton">بحث</button></div><div class="providers" id="providersList"></div></div></section>
+    <section class="wrap content" id="how"><div class="section-title"><div><span class="eyebrow eyebrow-dark">بكل سهولة</span><h2>كيف تحجز موعدك؟</h2></div></div><div class="how"><article class="step"><span>الخطوة 01</span><h3>اختر الخدمة</h3><p>تصفح مقدمي الخدمات واختر المكان الذي يناسب احتياجك.</p></article><article class="step"><span>الخطوة 02</span><h3>حدد الوقت</h3><p>اختر الخدمة والتاريخ ثم حدد الموعد المناسب لك.</p></article><article class="step"><span>الخطوة 03</span><h3>تابع حجزك</h3><p>راجع حجوزاتك وألغِ الحجز التجريبي متى شئت.</p></article></div></section>
+    <section class="wrap cta"><div><span class="eyebrow">هل تقدم خدمة؟</span><h2>نظّم مواعيدك مع موعدك</h2><p>هذه الصفحة للعرض المحلي. إدارة مقدم الخدمة الحقيقية متاحة عبر نسخة PHP عند تشغيلها على XAMPP.</p></div><a class="btn light" href="#providers">استعرض مقدمي الخدمات ←</a></section>
+  </main>
+  <footer><div class="wrap foot"><a class="brand" href="#"><span class="brand-icon">م</span><span>موعدك<small>منصة حجز الخدمات والمواعيد</small></span></a><span>مشروع تخرج جامعي · نسخة عرض محلية</span></div></footer>
+
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal"><div class="modal-head"><div><h2 id="modalTitle">احجز موعدك</h2><p id="modalProvider"></p></div><button class="close" data-close aria-label="إغلاق">×</button></div>
+      <div id="bookingAlert"></div>
+      <label class="field">الخدمة<select id="serviceSelect"></select></label>
+      <label class="field">التاريخ<input type="date" id="dateSelect"></label>
+      <div class="field">اختر الوقت<div class="slots" id="slots"></div></div>
+      <label class="field">اسمك<input id="clientName" placeholder="الاسم الكامل" maxlength="80"></label>
+      <label class="field">رقم الهاتف<input id="clientPhone" type="tel" placeholder="رقم الهاتف" maxlength="25"></label>
+      <div class="modal-actions"><button class="btn primary" id="confirmBooking">تأكيد طلب الحجز</button><button class="btn outline" data-close>إلغاء</button></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="bookingsModal" role="dialog" aria-modal="true" aria-labelledby="bookingsTitle"><div class="modal"><div class="modal-head"><div><h2 id="bookingsTitle">حجوزاتي التجريبية</h2><p>محفوظة محليًا على هذا المتصفح</p></div><button class="close" data-close aria-label="إغلاق">×</button></div><div class="booking-list" id="bookingList"></div><div class="modal-actions"><button class="btn outline" data-close>إغلاق</button></div></div></div>
+  <script>
+    (function(){
+      "use strict";
+      const categories=[
+        {name:"عيادات طبية",icon:"✚"},{name:"مراكز صيانة",icon:"⚙"},{name:"تدريب وتعليم",icon:"▤"},
+        {name:"صالونات حلاقة",icon:"✂"},{name:"مراكز تجميل",icon:"✧"},{name:"خدمات أخرى",icon:"✦"}
+      ];
+      const providers=[
+        {id:1,name:"عيادة النور",category:"عيادات طبية",description:"رعاية صحية وتشخيص في مواعيد مرنة مع فريق طبي متخصص.",address:"شارع الجامعة · وسط المدينة",rating:4.9,services:[{name:"استشارة طبية",price:120,duration:30},{name:"كشف عام",price:180,duration:45}],open:"09:00",close:"16:00"},
+        {id:2,name:"مركز إتقان للصيانة",category:"مراكز صيانة",description:"صيانة الأجهزة المنزلية والكهربائية بخبرة وموعد يناسبك.",address:"حي السلام · شارع 12",rating:4.7,services:[{name:"فحص جهاز",price:80,duration:30},{name:"صيانة منزلية",price:200,duration:60}],open:"09:00",close:"17:00"},
+        {id:3,name:"أكاديمية خطوة",category:"تدريب وتعليم",description:"دورات مهارية وتعليمية فردية وجماعية بإشراف مدربين.",address:"مركز الأعمال · الطابق الثاني",rating:4.8,services:[{name:"جلسة استشارية",price:100,duration:45},{name:"درس فردي",price:150,duration:60}],open:"10:00",close:"18:00"},
+        {id:4,name:"صالون لمسة",category:"صالونات حلاقة",description:"خدمات عناية شخصية وحلاقة في أجواء مريحة وحجوزات سريعة.",address:"حي الورود · شارع الملك",rating:4.6,services:[{name:"حلاقة شعر",price:60,duration:30},{name:"عناية متكاملة",price:130,duration:60}],open:"10:00",close:"20:00"},
+        {id:5,name:"جمال سبا",category:"مراكز تجميل",description:"جلسات عناية وتجميل باستخدام منتجات مختارة وخبرة عالية.",address:"الحي التجاري · مبنى 4",rating:4.9,services:[{name:"جلسة عناية",price:160,duration:60},{name:"استشارة بشرة",price:90,duration:30}],open:"09:00",close:"17:00"},
+        {id:6,name:"مركز توازن",category:"خدمات أخرى",description:"جلسات لياقة واستشارات صحية لمساعدتك على تحقيق أهدافك.",address:"طريق الحديقة · مجمع الرياضة",rating:4.5,services:[{name:"جلسة تدريب",price:110,duration:45},{name:"استشارة لياقة",price:70,duration:30}],open:"08:00",close:"16:00"}
+      ];
+      const storeKey="maw3idak_demo_bookings_v1";
+      const categoriesList=document.getElementById("categoriesList");
+      const providerList=document.getElementById("providersList");
+      const filter=document.getElementById("categoryFilter");
+      const searchBox=document.getElementById("searchBox");
+      let activeCategory="";
+      let selectedProvider=null;
+      let selectedTime="";
+      let bookings=loadBookings();
+      function loadBookings(){try{const data=JSON.parse(localStorage.getItem(storeKey)||"[]");return Array.isArray(data)?data:[]}catch(e){return[]}}
+      function saveBookings(){localStorage.setItem(storeKey,JSON.stringify(bookings));updateCount()}
+      function updateCount(){document.getElementById("bookingCount").textContent=String(bookings.filter(b=>b.status!=="ملغي").length)}
+      function safe(text){const el=document.createElement("span");el.textContent=String(text);return el.innerHTML}
+      function renderCategories(){
+        categoriesList.innerHTML=categories.map(c=>`<button class="category ${activeCategory===c.name?"active":""}" data-category="${safe(c.name)}"><span class="cat-icon">${c.icon}</span><b>${safe(c.name)}</b><small>اعرض المواعيد ←</small></button>`).join("");
+        filter.innerHTML='<option value="">كل التصنيفات</option>'+categories.map(c=>`<option value="${safe(c.name)}">${safe(c.name)}</option>`).join("");
+        filter.value=activeCategory;
+      }
+      function renderProviders(){
+        const q=searchBox.value.trim().toLowerCase();
+        const shown=providers.filter(p=>(!activeCategory||p.category===activeCategory)&&(!q||[p.name,p.category,p.description,p.address,...p.services.map(s=>s.name)].join(" ").toLowerCase().includes(q)));
+        document.getElementById("providerCount").textContent=`${shown.length} مقدم خدمة متاح`;
+        providerList.innerHTML=shown.length?shown.map(p=>`<article class="provider"><div class="cover"><span class="avatar">${safe(p.name.slice(0,1))}</span><span class="tag">${safe(p.category)}</span></div><div class="provider-body"><div class="provider-head"><h3>${safe(p.name)}</h3><span class="rating">★ ${p.rating.toFixed(1)}</span></div><p>${safe(p.description)}</p><div class="location">⌖ ${safe(p.address)}</div><button class="btn outline" data-provider="${p.id}">عرض الخدمات وحجز موعد ←</button></div></article>`).join(""):'<div class="empty"><span style="font-size:28px">⌕</span><h3>لا توجد نتائج</h3><p>جرّب تغيير كلمة البحث أو التصنيف.</p></div>';
+      }
+      function localDate(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+      function openBooking(providerId){
+        selectedProvider=providers.find(p=>p.id===Number(providerId));selectedTime="";
+        if(!selectedProvider)return;
+        document.getElementById("modalTitle").textContent="احجز موعدك";
+        document.getElementById("modalProvider").textContent=`${selectedProvider.name} · ${selectedProvider.category}`;
+        document.getElementById("bookingAlert").innerHTML="";
+        document.getElementById("serviceSelect").innerHTML=selectedProvider.services.map((s,i)=>`<option value="${i}">${safe(s.name)} — ${s.price} ر.س · ${s.duration} دقيقة</option>`).join("");
+        const today=new Date();document.getElementById("dateSelect").min=localDate(today);document.getElementById("dateSelect").value=localDate(today);
+        document.getElementById("clientName").value=localStorage.getItem("maw3idak_demo_name")||"";
+        document.getElementById("clientPhone").value=localStorage.getItem("maw3idak_demo_phone")||"";
+        renderSlots();document.getElementById("bookingModal").classList.add("show");
+      }
+      function renderSlots(){
+        if(!selectedProvider)return;
+        selectedTime="";
+        const service=selectedProvider.services[Number(document.getElementById("serviceSelect").value)||0];
+        const date=document.getElementById("dateSelect").value;
+        const container=document.getElementById("slots");
+        if(!date){container.innerHTML="<span style='color:#75817b'>اختر تاريخًا لعرض المواعيد.</span>";return}
+        const [startHour,startMinute]=selectedProvider.open.split(":").map(Number);
+        const [endHour,endMinute]=selectedProvider.close.split(":").map(Number);
+        const dayStart=startHour*60+startMinute,dayEnd=endHour*60+endMinute;
+        const times=[];
+        for(let min=dayStart;min+service.duration<=dayEnd;min+=30){
+          const label=`${String(Math.floor(min/60)).padStart(2,"0")}:${String(min%60).padStart(2,"0")}`;
+          const finish=min+service.duration;
+          const conflicts=bookings.some(b=>b.providerId===selectedProvider.id&&b.date===date&&b.status!=="ملغي"&&min<toMinutes(b.end)&&finish>toMinutes(b.time));
+          const isPast=date===localDate(new Date())&&min<=new Date().getHours()*60+new Date().getMinutes();
+          times.push(`<button type="button" class="slot" data-time="${label}" ${conflicts||isPast?"disabled":""}>${label}</button>`);
+        }
+        container.innerHTML=times.length?times.join(""):"<span style='color:#75817b'>لا توجد أوقات متاحة في هذا اليوم.</span>";
+      }
+      function toMinutes(time){const parts=time.split(":").map(Number);return parts[0]*60+(parts[1]||0)}
+      function confirmBooking(){
+        const name=document.getElementById("clientName").value.trim();
+        const phone=document.getElementById("clientPhone").value.trim();
+        const date=document.getElementById("dateSelect").value;
+        const alertBox=document.getElementById("bookingAlert");
+        if(!name||!phone||!date||!selectedTime){alertBox.innerHTML='<div class="alert" style="background:#fff0ee;color:#9b3030">أكمل الاسم والهاتف والتاريخ واختر وقتًا متاحًا.</div>';return}
+        const service=selectedProvider.services[Number(document.getElementById("serviceSelect").value)||0];
+        const start=toMinutes(selectedTime),end=start+service.duration;
+        const conflict=bookings.some(b=>b.providerId===selectedProvider.id&&b.date===date&&b.status!=="ملغي"&&start<toMinutes(b.end)&&end>toMinutes(b.time));
+        if(conflict){alertBox.innerHTML='<div class="alert" style="background:#fff0ee;color:#9b3030">هذا الوقت حُجز للتو. اختر وقتًا آخر.</div>';renderSlots();return}
+        const number="MD"+Date.now().toString().slice(-8);
+        bookings.push({number,providerId:selectedProvider.id,provider:selectedProvider.name,service:service.name,date,time:selectedTime,end:`${String(Math.floor(end/60)).padStart(2,"0")}:${String(end%60).padStart(2,"0")}`,price:service.price,client:name,phone,status:"بانتظار التأكيد"});
+        localStorage.setItem("maw3idak_demo_name",name);localStorage.setItem("maw3idak_demo_phone",phone);saveBookings();
+        alertBox.innerHTML=`<div class="alert">تم تسجيل طلبك التجريبي بنجاح. رقم الحجز <b>${number}</b></div>`;
+        document.getElementById("modalTitle").textContent="تم استلام طلب الحجز";
+        document.querySelector("#bookingModal .modal-actions").innerHTML='<button class="btn primary" id="doneBooking">حسنًا</button>';
+        document.getElementById("doneBooking").addEventListener("click",closeBooking);
+      }
+      function showBookings(){
+        const list=document.getElementById("bookingList");
+        list.innerHTML=bookings.length?bookings.slice().reverse().map(b=>`<article class="booking-item"><div><b>${safe(b.service)}</b> — ${safe(b.provider)}<small>${safe(b.date)} · ${safe(b.time)} · ${b.price} ر.س · رقم ${safe(b.number)}</small><span class="pill">${safe(b.status)}</span>${b.status!=="ملغي"?`<br><button class="cancel" data-cancel="${safe(b.number)}">إلغاء الحجز التجريبي</button>`:""}</div></article>`).join(""):'<div class="empty">لا توجد حجوزات بعد. اختَر مقدم خدمة لبدء الحجز.</div>';
+        document.getElementById("bookingsModal").classList.add("show");
+      }
+      function closeBooking(){document.getElementById("bookingModal").classList.remove("show");renderSlots()}
+      categoriesList.addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(!b)return;activeCategory=activeCategory===b.dataset.category?"":b.dataset.category;renderCategories();renderProviders();document.getElementById("providers").scrollIntoView({behavior:"smooth"})});
+      providerList.addEventListener("click",e=>{const b=e.target.closest("[data-provider]");if(b)openBooking(b.dataset.provider)});
+      document.getElementById("searchButton").addEventListener("click",renderProviders);
+      searchBox.addEventListener("input",renderProviders);
+      filter.addEventListener("change",()=>{activeCategory=filter.value;renderCategories();renderProviders()});
+      document.getElementById("serviceSelect").addEventListener("change",renderSlots);
+      document.getElementById("dateSelect").addEventListener("change",renderSlots);
+      document.getElementById("slots").addEventListener("click",e=>{const b=e.target.closest("[data-time]");if(!b||b.disabled)return;selectedTime=b.dataset.time;document.querySelectorAll(".slot").forEach(s=>s.classList.toggle("selected",s===b))});
+      document.getElementById("confirmBooking").addEventListener("click",confirmBooking);
+      document.getElementById("myBookings").addEventListener("click",showBookings);
+      document.getElementById("bookingList").addEventListener("click",e=>{const b=e.target.closest("[data-cancel]");if(!b)return;bookings=bookings.map(item=>item.number===b.dataset.cancel?{...item,status:"ملغي"}:item);saveBookings();showBookings()});
+      document.getElementById("clearDemo").addEventListener("click",()=>{if(confirm("مسح كل الحجوزات التجريبية المحفوظة في هذا المتصفح؟")){bookings=[];saveBookings();showBookings()}});
+      document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>{document.getElementById("bookingModal").classList.remove("show");document.getElementById("bookingsModal").classList.remove("show")}));
+      document.querySelectorAll(".modal-backdrop").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
+      document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".modal-backdrop").forEach(m=>m.classList.remove("show"))});
+      renderCategories();renderProviders();updateCount();
+    })();
+  </script>
+</body>
+</html>
